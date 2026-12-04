@@ -1,0 +1,29 @@
+GET http://localhost:3001/api/actividades
+
+###
+GET http://localhost:3001/api/actividades/6b123df54f57718f0ea8bee8
+
+###
+POST http://localhost:3001/api/actividades
+Content-Type: application/json
+
+{
+    "title": "Comprar víveres de la semana",
+    "description": "Adquirir frutas, verduras y artículos de limpieza.",
+    "date": "2026-12-04",
+    "time": "17:00",
+    "priority": "Media",
+    "status": "pendiente"
+}
+
+###
+PATCH http://localhost:3001/api/actividades/6b123df54f57718f0ea8bee8
+Content-Type: application/json
+
+{
+    "priority": "Baja",
+    "time" : "09:00"
+}
+
+###
+DELETE http://localhost:3001/api/actividades/6b1237f6905a8ac8a0c04799

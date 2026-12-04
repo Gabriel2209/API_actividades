@@ -1,0 +1,27 @@
+{
+  "name": "proyectoparcial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Omar Salazar",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "mongodb": "7.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "standard": "^17.1.2"
+  },
+  "eslintConfig": {
+    "extends": "standard"
+  }
+}
