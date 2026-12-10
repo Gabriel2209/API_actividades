@@ -2,9 +2,11 @@ import express from 'express'
 import 'dotenv/config'
 import { tareaRouter } from './routes/taskRoutes.js'
 import { connectDB } from './config/db.js'
+import cors from 'cors'
 const app = express()
 const PORT = process.env.PORT || 1234
 app.disable('x-powered-by')
+app.use(cors({ origin: 'http://localhost:4200' }))
 app.use(express.json())
 app.use('/api/actividades', tareaRouter)
 
